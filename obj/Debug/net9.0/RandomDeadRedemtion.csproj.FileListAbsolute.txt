@@ -1,0 +1,14 @@
+C:\Users\Crys\Desktop\RandomDeadRedemtion\bin\Debug\net9.0\RandomDeadRedemtion.exe
+C:\Users\Crys\Desktop\RandomDeadRedemtion\bin\Debug\net9.0\RandomDeadRedemtion.deps.json
+C:\Users\Crys\Desktop\RandomDeadRedemtion\bin\Debug\net9.0\RandomDeadRedemtion.runtimeconfig.json
+C:\Users\Crys\Desktop\RandomDeadRedemtion\bin\Debug\net9.0\RandomDeadRedemtion.dll
+C:\Users\Crys\Desktop\RandomDeadRedemtion\bin\Debug\net9.0\RandomDeadRedemtion.pdb
+C:\Users\Crys\Desktop\RandomDeadRedemtion\obj\Debug\net9.0\RandomDeadRedemtion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Crys\Desktop\RandomDeadRedemtion\obj\Debug\net9.0\RandomDeadRedemtion.AssemblyInfoInputs.cache
+C:\Users\Crys\Desktop\RandomDeadRedemtion\obj\Debug\net9.0\RandomDeadRedemtion.AssemblyInfo.cs
+C:\Users\Crys\Desktop\RandomDeadRedemtion\obj\Debug\net9.0\RandomDeadRedemtion.csproj.CoreCompileInputs.cache
+C:\Users\Crys\Desktop\RandomDeadRedemtion\obj\Debug\net9.0\RandomDeadRedemtion.dll
+C:\Users\Crys\Desktop\RandomDeadRedemtion\obj\Debug\net9.0\refint\RandomDeadRedemtion.dll
+C:\Users\Crys\Desktop\RandomDeadRedemtion\obj\Debug\net9.0\RandomDeadRedemtion.pdb
+C:\Users\Crys\Desktop\RandomDeadRedemtion\obj\Debug\net9.0\RandomDeadRedemtion.genruntimeconfig.cache
+C:\Users\Crys\Desktop\RandomDeadRedemtion\obj\Debug\net9.0\ref\RandomDeadRedemtion.dll
